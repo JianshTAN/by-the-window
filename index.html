@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>谭建生 · 个人主页</title>
+<link rel="canonical" href="https://jianshtan.github.io/">
+<link rel="alternate" hreflang="zh-CN" href="https://jianshtan.github.io/">
+<link rel="alternate" hreflang="en" href="https://jianshtan.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://jianshtan.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jianshtan.github.io/">
+<meta property="og:title" content="谭建生 · 个人主页">
+<meta property="og:description" content="我是谭建生，现在住在上海。这里写了我在南京参与商场改造和开业筹备，以及在上海做后勤平台运营的经历。">
+<meta property="og:image" content="https://jianshtan.github.io/media/day.webp">
+<meta property="og:image:width" content="1586">
+<meta property="og:image:height" content="992">
+<meta property="og:image:alt" content="阳台上的黑猫望着远处的屋顶，身旁有几盆红花。AI 概念插画。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#abd8ea">
+<meta name="description" content="我是谭建生，现在住在上海。这里写了我在南京参与商场改造和开业筹备，以及在上海做后勤平台运营的经历。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<script src="light.js"></script>
+<link rel="stylesheet" href="home.css">
+<script defer src="home.js"></script>
+<script defer src="air.js"></script>
+</head>
+<body>
+<a href="#work" class="skip">跳到工作经历</a>
+<main>
+ <section class="landing" id="home" aria-labelledby="hello" tabindex="-1">
+  <div class="landscape">
+    <picture class="scene day">
+      <source media="(max-aspect-ratio: 7/12)" srcset="media/portrait.webp">
+      <source media="(max-aspect-ratio: 10/9)" srcset="media/tablet.webp">
+      <img fetchpriority="high" src="media/day.webp" srcset="media/day-1100.webp 1100w, media/day.webp 1586w" sizes="(max-aspect-ratio: 16/10) 160vh, 100vw" width="1586" height="992" alt="阳台上的黑猫望着远处的屋顶，身旁有几盆红花。AI 概念插画。">
+    </picture>
+    <picture class="scene night" aria-hidden="true">
+      <source media="(max-aspect-ratio: 7/12)" srcset="media/pnight.webp">
+      <source media="(max-aspect-ratio: 10/9)" srcset="media/tnight.webp">
+      <img fetchpriority="low" decoding="async" src="media/night.webp" srcset="media/night-1100.webp 1100w, media/night.webp 1585w" sizes="(max-aspect-ratio: 16/10) 160vh, 100vw" width="1585" height="992" alt="">
+    </picture>
+    <canvas id="air" aria-hidden="true"></canvas>
+  </div>
+  <header>
+    <div class="byline">
+      <span class="signature" lang="en">Jiansheng</span>
+      <span class="local" title="上海时间"><svg aria-hidden="true" focusable="false" class="i i-tick" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.4"/><path class="hour" d="M12 12V7.25"/><path class="minute" d="M12 12V5.5"/></svg><span>上海</span> <time class="clock" aria-label="上海时间"></time></span>
+    </div>
+    <nav aria-label="页面选项"><button class="mode" type="button" aria-label="切换到夜晚" title="切换到夜晚" data-night="切换到夜晚" data-day="切换到白天"><svg aria-hidden="true" focusable="false" class="i i-moon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14.15A9.12 9.12 0 0 1 9.7 3.04a9.1 9.1 0 1 0 11.1 11.11Z"/><path d="M17.1 2.8v5m-2.5-2.5h5"/></svg><svg aria-hidden="true" focusable="false" class="i i-sun" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.45"/><path d="M12 1.5v2.6m0 15.8v2.6M1.5 12h2.6m15.8 0h2.6M4.65 4.65l1.78 1.78m11.14 11.14 1.78 1.78M4.65 19.35l1.78-1.78M17.57 6.43l1.78-1.78"/></svg></button><a class="language" lang="en" hreflang="en" href="en.html" aria-label="English" title="English">EN</a></nav>
+  </header>
+  <div class="note">
+    <div class="hello">
+      <h1 id="hello">你好，欢迎来坐坐。</h1>
+      <p><span class="phrase">我是谭建生。</span><span class="phrase">以前在南京工作，</span><span class="phrase">现在住在上海。</span></p>
+      <div class="links">
+        <a class="action more" href="#work">工作经历<svg aria-hidden="true" focusable="false" class="i i-down" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M5.5 13.5 12 20l6.5-6.5"/></svg></a>
+        <a class="action invitation" href="mailto:tjs0606@outlook.com">给我写信<svg aria-hidden="true" focusable="false" class="i i-mail" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg></a>
+      </div>
+    </div>
+    <div id="write-panel" hidden>
+      <h1 id="contact-heading">给我写信</h1>
+      <a class="address" href="mailto:tjs0606@outlook.com" title="用邮件应用给我写信">tjs0606@outlook.com<svg aria-hidden="true" focusable="false" class="i i-send" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18.5 5.5M7 5.5h11.5V17"/></svg></a>
+      <div class="links"><button class="copy action" type="button" data-copied="邮箱已复制" data-manual="已选中邮箱，请手动复制。" data-label="复制邮箱"><svg aria-hidden="true" focusable="false" class="i i-copy" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 5v-.9A1.7 1.7 0 0 0 13.8 2.4H4.7A1.7 1.7 0 0 0 3 4.1v9.8c0 1 .9 1.8 1.8 1.8H5"/></svg><svg aria-hidden="true" focusable="false" class="i i-check" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><span>复制邮箱</span></button><a class="return action" href="#home"><svg aria-hidden="true" focusable="false" class="i i-back" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg>返回</a></div>
+      <span role="status" class="notice"></span>
+    </div>
+  </div>
+  <button class="cat" type="button" aria-label="摸摸猫" data-sun="燕子飞过了屋顶。" data-stars="窗边亮起了萤火。" hidden>
+    <svg viewBox="0 0 46 36" width="46" height="36" aria-hidden="true"><path d="M10 25 2 19m17 0-4-11m14 8L32 4"/></svg>
+  </button>
+  <div class="activity sr" role="status" data-error="没能切换画面，请再试一次。"></div>
+ </section>
+ <section class="letter" id="work" aria-labelledby="route" tabindex="-1">
+  <div class="page">
+    <div class="letterhead">
+      <h2 id="route">从南京到上海</h2>
+      <div class="reading-tools">
+        <button type="button" class="read-all" data-expand="全部展开" data-collapse="全部收起" hidden><svg aria-hidden="true" focusable="false" class="i i-unfold" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"/><path d="M12 4.5v15"/></svg><span>全部展开</span></button>
+        <a href="#home" class="home-link">回到窗边<svg aria-hidden="true" focusable="false" class="i i-up" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V4m-6.5 6.5L12 4l6.5 6.5"/></svg></a>
+      </div>
+    </div>
+    <article class="stop" id="nanjing">
+      <a class="print" href="media/nanjing.webp" data-location="南京 · 梧桐树下" aria-label="放大插画 · 南京 · 梧桐树下">
+        <span class="paper">
+          <img loading="lazy" src="media/nanjing-480.webp" width="480" height="320" alt="秋天的南京，一位骑车人穿过洒满阳光的梧桐树荫。">
+          <span class="zoom"><svg aria-hidden="true" focusable="false" class="i i-expand" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M4 10V4h6M20 14v6h-6"/></svg></span>
+        </span>
+        <svg viewBox="0 0 170 95" width="170" height="95" aria-hidden="true" class="postmark">
+      <g stroke="currentColor" fill="none" stroke-width="1.4">
+      <circle cx="46" cy="47" r="41" fill="var(--paper)" fill-opacity=".94"/><circle cx="46" cy="47" r="37.5" stroke-width=".8"/>
+      <path d="M10.5 34h71M10.5 60h71"/>
+      <path d="M81 35c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 42c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 49c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 56c20 9 28 -7 46 0s23 5 39 0"/>
+      <path id="nanjing-post" d="M17 46A29 29 0 0 1 75 46" stroke="none"/>
+      </g><g fill="currentColor" text-anchor="middle">
+      <text x="46" y="54" font-size="20" letter-spacing="1">2020</text>
+      <text font-size="11.4" letter-spacing="1.8"><textPath href="#nanjing-post" startOffset="50%">NANJING</textPath></text>
+      <text x="46" y="76" font-size="14" letter-spacing="2">南京</text></g>
+    </svg>
+      </a>
+      <div class="account">
+        <div class="stop-heading">
+          <h3><span>南京</span><span class="company">金茂商业</span></h3>
+          <span class="years"><time datetime="2020">2020</time>–<time datetime="2024">2024</time></span>
+        </div>
+        <p class="intro">加入金茂时，我是管培生，参与了商场改造和开业筹备。后来我先做主管，再做<span class="phrase">计划运营经理</span>，负责经营分析和绩效管理。每个季度，我都会和招商、营运、物业、市场团队一起回看目标完成得怎么样。</p>
+        <div class="stories">
+        <details id="opening" class="story">
+          <summary><svg aria-hidden="true" focusable="false" class="i i-unfold" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"/><path d="M12 4.5v15"/></svg><span>开业前的那张时间表</span></summary>
+          <div class="passage">
+            <p>一家店最早哪天能进场装修？这件事得问两拨人。招商同事知道合同什么时候能签，工程同事知道铺面什么时候能交。</p>
+            <p>给这座 <span class="phrase">9.6 万平方米</span>的商业综合体编制开业总计划时，我把两个日期排在了同一张表上。再从开业日往前倒推，就能看出哪些店铺的装修时间最紧。开业后，我还牵头复盘了改造过程和第一年的经营情况。</p>
+          </div>
+        </details>
+        <details id="parking" class="story">
+          <summary><svg aria-hidden="true" focusable="false" class="i i-unfold" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"/><path d="M12 4.5v15"/></svg><span>停车不方便，难在哪一步？</span></summary>
+          <div class="passage">
+            <p>假如顾客在问卷里写了“停车不方便”，我还想知道一件事。是来的时候找不到入口，还是走的时候找不到车？</p>
+            <p>前者要看司机转弯前能不能看清入口标识，后者要看顾客走出电梯后能不能认出停车分区。我负责组织商户和顾客满意度调查，再和营运、物业团队梳理反馈。日常服务能解决的就安排跟进，涉及设施改造的再评估费用。</p>
+          </div>
+        </details>
+        </div>
+      </div>
+    </article>
+    <article class="stop" id="shanghai">
+      <a class="print" href="media/shanghai.webp" data-location="上海 · 苏州河畔" aria-label="放大插画 · 上海 · 苏州河畔">
+        <span class="paper">
+          <img loading="lazy" src="media/shanghai-480.webp" width="480" height="320" alt="入夜的上海，苏州河畔的街灯在水面上投下橙色的倒影。">
+          <span class="zoom"><svg aria-hidden="true" focusable="false" class="i i-expand" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M10 20H4v-6M4 10V4h6M20 14v6h-6"/></svg></span>
+        </span>
+        <svg viewBox="0 0 170 95" width="170" height="95" aria-hidden="true" class="postmark">
+      <g stroke="currentColor" fill="none" stroke-width="1.4">
+      <circle cx="46" cy="47" r="41" fill="var(--paper)" fill-opacity=".94"/><circle cx="46" cy="47" r="37.5" stroke-width=".8"/>
+      <path d="M10.5 34h71M10.5 60h71"/>
+      <path d="M81 35c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 42c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 49c20 9 28 -7 46 0s23 5 39 0"/><path d="M81 56c20 9 28 -7 46 0s23 5 39 0"/>
+      <path id="shanghai-post" d="M17 46A29 29 0 0 1 75 46" stroke="none"/>
+      </g><g fill="currentColor" text-anchor="middle">
+      <text x="46" y="54" font-size="20" letter-spacing="1">2024</text>
+      <text font-size="11.4" letter-spacing="1.8"><textPath href="#shanghai-post" startOffset="50%">SHANGHAI</textPath></text>
+      <text x="46" y="76" font-size="14" letter-spacing="2">上海</text></g>
+    </svg>
+      </a>
+      <div class="account">
+        <div class="stop-heading">
+          <h3><span>上海</span><span class="company">远东宏信</span></h3>
+          <span class="years"><time datetime="2024">2024</time>–<time datetime="2025">2025</time></span>
+        </div>
+        <p class="intro">以前我围着一座商场转。到了上海，我在<span class="phrase">后勤平台</span>做运营，同时支持<span class="phrase">四个项目</span>。我把各项目的开支、预算和进度放在一起比较，也负责协调采购，和团队一起完善供应商评价办法。</p>
+        <div class="stories">
+        <details id="budget" class="story">
+          <summary><svg aria-hidden="true" focusable="false" class="i i-unfold" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"/><path d="M12 4.5v15"/></svg><span>这个月少花的钱，算省下来了吗？</span></summary>
+          <div class="passage">
+            <p>假设两个项目这个月都比预算少花了一笔钱。一个已经完工，结算价比预计低。另一个还在等交付，付款推迟了一个月。</p>
+            <p>前一笔可能真的省下来了，后一笔下个月还得付。我每月和项目团队核对预算时，会把进度表放在手边。确认了进度和付款日期，才知道该把一笔支出移到下个月，还是该调整全年的预测。</p>
+          </div>
+        </details>
+        <details id="gift" class="story">
+          <summary><svg aria-hidden="true" focusable="false" class="i i-unfold" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12h15"/><path d="M12 4.5v15"/></svg><span>给一盒礼物定价</span></summary>
+          <div class="passage">
+            <p>我还牵头做过一款礼盒。盒子里装什么、每样装多少，得先想清楚谁会买这盒礼物，打算在什么场合送给谁。</p>
+            <p>同样的价钱，可以多选几样，每样装一点，也可以只挑一两样，分量给足。我比较了同类礼盒的规格、售价和销售渠道，算了不同搭配的成本，提出选品和定价建议，再和团队一起把礼盒推向市场。</p>
+          </div>
+        </details>
+        </div>
+      </div>
+    </article>
+    <footer>
+      <div class="signoff">
+        <p class="postscript"><span class="phrase">如果给你的城市画一枚邮票，</span><span class="phrase">你会画哪里？</span></p>
+        <div class="afterword"><a class="write" href="mailto:tjs0606@outlook.com" title="用邮件应用给我写信"><svg aria-hidden="true" focusable="false" class="i i-mail" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>tjs0606@outlook.com</span></a><button class="copy action" type="button" data-copied="邮箱已复制" data-manual="已选中邮箱，请手动复制。" data-label="复制邮箱"><svg aria-hidden="true" focusable="false" class="i i-copy" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12.5" height="13" rx="2"/><path d="M15.5 5v-.9A1.7 1.7 0 0 0 13.8 2.4H4.7A1.7 1.7 0 0 0 3 4.1v9.8c0 1 .9 1.8 1.8 1.8H5"/></svg><svg aria-hidden="true" focusable="false" class="i i-check" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><span>复制邮箱</span></button><span role="status" class="notice"></span></div>
+      </div>
+      <small>本站插画由 AI 生成，画中场景为虚构。</small>
+    </footer>
+  </div>
+ </section>
+</main>
+<dialog class="viewer" aria-label="两座城市的插画">
+ <div class="frame">
+   <button type="button" class="close" aria-label="关闭大图"><svg aria-hidden="true" focusable="false" class="i i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 5.5 13 13m0-13-13 13"/></svg></button>
+   <img width="1536" height="1024" alt="">
+   <div class="caption">
+     <p aria-live="polite"></p>
+     <button type="button" class="prev" aria-label="上一张"><svg aria-hidden="true" focusable="false" class="i i-back" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+     <button type="button" class="next" aria-label="下一张"><svg aria-hidden="true" focusable="false" class="i i-next" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+   </div>
+ </div>
+</dialog>
+</body>
+</html>
