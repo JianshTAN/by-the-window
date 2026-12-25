@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jianshtan.github.io/sitemap.xml
+Sitemap: https://jianshtan.github.io/by-the-window/sitemap.xml
